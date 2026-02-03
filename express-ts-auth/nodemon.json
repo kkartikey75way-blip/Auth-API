@@ -1,0 +1,6 @@
+{
+  "watch": ["app"],
+  "ext": "ts,json",
+  "ignore": ["dist", "node_modules"],
+  "exec": "ts-node --project tsconfig.json app/server.ts"
+}
