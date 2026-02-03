@@ -9,5 +9,7 @@ export const env = {
 
   JWT_EXPIRES_IN: process.env.JWT_EXPIRES_IN as string,
 
-  GOOGLE_CLIENT_ID: process.env.GOOGLE_CLIENT_ID as string
+  GOOGLE_CLIENT_ID: process.env.GOOGLE_CLIENT_ID as string,
+
+  MONGO_URI: process.env.MONGO_URI as string
 };
